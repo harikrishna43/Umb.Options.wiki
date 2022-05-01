@@ -1,1 +1,0 @@
-Umbraco Package for styling the views based on the option.
